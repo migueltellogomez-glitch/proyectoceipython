@@ -1,0 +1,7 @@
+id_vehiculo,tipo_vehiculo,kilometraje,coste_reparacion,descripcion_averia,estado
+1,Camion Basura,150200,1250.50,Fallo en el sistema hidraulico del compactador,Pendiente
+2,Furgoneta,45000,150.00,Cambio de aceite y revision de frenos de disco,Completado
+3,Barredora,12000,890.75,Sustitucion de cepillos laterales y motor de succion,En curso
+4,Camion Basura,210000,2100.00,Averia grave en la transmision y perdida de liquido,Pendiente
+5,Furgoneta,88000,320.40,Reparacion de luces traseras y espejo retrovisor,Completado
+6,Camion Basura,45000,150.00,Cambio de aceite y revision de frenos de disco,En curso
